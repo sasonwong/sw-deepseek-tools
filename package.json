@@ -1,5 +1,5 @@
 {
-  "name": "deepseek-tools",
+  "name": "sw-deepseek-tools",
   "version": "0.1.0",
   "private": true,
   "description": "DeepSeek web search, fetch and OCR tools for pi and OpenCode",
@@ -23,5 +23,6 @@
   ],
   "scripts": {
     "test": "node --test"
-  }
+  },
+  "author": "Sason Wong"
 }

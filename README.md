@@ -1,4 +1,4 @@
-# deepseek-tools
+# sw-deepseek-tools
 
 DeepSeek's web search, page fetch and OCR as agent tools, for **pi** and **OpenCode** only. One core, two thin adapters, one JSON Schema source.
 
@@ -15,13 +15,13 @@ OpenCode already ships `webfetch`, so its adapter registers only search and OCR.
 Not published to npm (`"private": true`). Clone it and point both hosts at the checkout:
 
 ```bash
-git clone https://github.com/sasonwong/deepseek-tools
+git clone https://github.com/sasonwong/sw-deepseek-tools
 ```
 
 **pi** — the package declares `pi.extensions`, so pi needs only the path:
 
 ```bash
-pi install /path/to/deepseek-tools
+pi install /path/to/sw-deepseek-tools
 ```
 
 That writes the path into `settings.json`; a `~`-relative path also resolves.
@@ -30,7 +30,7 @@ That writes the path into `settings.json`; a `~`-relative path also resolves.
 
 ```json
 {
-  "plugins": ["/path/to/deepseek-tools"]
+  "plugins": ["/path/to/sw-deepseek-tools"]
 }
 ```
 
