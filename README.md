@@ -75,6 +75,10 @@ Adapters cannot be unit-tested outside a host: `@earendil-works/pi-coding-agent`
 
 Both are internal-ish APIs; a host upgrade can break an adapter without breaking the core.
 
+## Repository hygiene
+
+Examples, tests and docs use placeholders and obviously fake values only. Do not commit a hostname, a real user path, an account or directory ID, a credential, or measured data; keep those in a private repository or an untracked note.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
